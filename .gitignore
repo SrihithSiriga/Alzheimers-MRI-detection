@@ -1,0 +1,16 @@
+# Virtual environment
+alzheimersenv/
+venv/
+myenv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset (very important)
+Dataset/
+test_MRI_images/
+
+# OS junk
+.DS_Store
+Thumbs.db
